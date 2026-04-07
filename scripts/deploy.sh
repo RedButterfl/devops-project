@@ -10,4 +10,5 @@ fi
 mkdir -p $destination
 echo "Déploiement de $source vers $destination..."
 cp -r $source/* $destination/
+echo "Date : $(date)"
 echo "Déploiement terminé !"
